@@ -1,0 +1,49 @@
+; GoConsoleOS High Contrast Theme for Windows 11
+; Deep navy surfaces, cyan highlights, high-contrast readable.
+; Appears in Settings > Personalization > Themes as "GoConsoleOS Contrast".
+
+[Theme]
+DisplayName=GoConsoleOS Contrast
+ThemeId={0A0F1E00-4C9A-4E00-A5C9-00DBC9001E00}
+
+[Control Panel\Desktop]
+Wallpaper=%WALLPAPER%
+TileWallpaper=0
+WallpaperStyle=10
+
+[Control Panel\Colors]
+Background=13 13 20
+Window=5 5 10
+WindowText=240 240 255
+Menu=13 13 20
+ActiveTitle=0 201 219
+InactiveTitle=13 13 20
+MenuText=240 240 255
+ActiveBorder=0 201 219
+InactiveBorder=20 20 32
+GrayText=136 136 170
+ButtonFace=15 15 25
+ButtonText=240 240 255
+ButtonHilight=123 45 255
+Highlight=0 201 219
+HighlightText=13 13 20
+InfoWindow=13 13 20
+InfoText=240 240 255
+
+[VisualStyles]
+Path=%SystemRoot%\resources\Themes\Aero\AeroLite.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+HighContrast=4
+Transparency=0
+AutoColorization=0
+ColorizationColor=0xFFAAB8FF
+
+[MasterThemeSelector]
+MTSM=RJHUWU
+
+[AppMetrics]
+; Keep stock metrics.
+
+[Sounds]
+; Keep default Windows 11 sounds untouched.

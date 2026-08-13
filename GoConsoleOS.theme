@@ -1,0 +1,48 @@
+; GoConsoleOS Theme for Windows 11
+; Dark console palette - #0A0F1E background, #00C9DB accent
+; Keep it stock Windows 11 - just reskinned.
+
+[Theme]
+DisplayName=GoConsoleOS
+ThemeId={7B7C3C1E-0A0F-4E00-A5C9-00DB1111A5C9}
+
+[Control Panel\Desktop]
+Wallpaper=%WALLPAPER%
+TileWallpaper=0
+WallpaperStyle=10
+Pattern=
+
+[Control Panel\Colors]
+Background=13 13 20
+Window=20 20 31
+WindowText=240 240 255
+Menu=20 20 31
+ActiveTitle=0 201 219
+InactiveTitle=20 20 31
+MenuText=240 240 255
+ActiveBorder=0 201 219
+InactiveBorder=26 26 40
+GrayText=136 136 170
+ButtonFace=20 20 31
+ButtonText=240 240 255
+ButtonHilight=123 45 255
+Highlight=0 201 219
+HighlightText=13 13 20
+InfoWindow=20 20 31
+InfoText=240 240 255
+
+[VisualStyles]
+Path=%SystemRoot%\Resources\Themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=0
+ColorizationColor=0xFFAAB8FF
+
+[MasterThemeSelector]
+MTSM=RJHUWU
+
+[Windows\Control Panel\Desktop]
+MultiTaskingAltTabFilter=0
+
+[Sounds]
+; Keep default Windows 11 sounds untouched.
