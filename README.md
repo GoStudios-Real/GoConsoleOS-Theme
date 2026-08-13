@@ -1,5 +1,11 @@
 # GoConsoleOS Theme for Windows 11
 
+<p align="center">
+  <img src="assets/banner.svg" alt="GoConsoleOS Theme" width="100%" />
+  <br/>
+  <img src="assets/logo.svg" alt="GoConsoleOS Theme logo" width="280" />
+</p>
+
 Turn your Windows 11 into a GoConsoleOS-style console — dark navy surfaces,
 cyan (#00C9DB) accents — **while keeping 100% of Microsoft Windows 11
 underneath**. No third-party mods, no shell replacements, no system files
@@ -100,3 +106,13 @@ Settings → Personalization → Start.
   → Mouse pointer and touch once — the cyan color is already selected.
 
 Part of the GoConsoleOS companion suite (GoStudios).
+
+---
+
+## License
+
+Copyright © 2026 GoStudios. All rights reserved.
+
+Provided for educational and personal use; redistribution or commercial use requires permission.
+
+**GoConsoleOS™** and the **GoConsoleOS logo** are trademarks of GoStudios. Windows is a trademark of Microsoft Corporation.
