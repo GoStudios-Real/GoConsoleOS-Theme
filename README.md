@@ -116,3 +116,11 @@ Copyright © 2026 GoStudios. All rights reserved.
 Provided for educational and personal use; redistribution or commercial use requires permission.
 
 **GoConsoleOS™** and the **GoConsoleOS logo** are trademarks of GoStudios. Windows is a trademark of Microsoft Corporation.
+
+
+---
+
+## OpenCode
+
+This repository is maintained with [OpenCode](https://opencode.ai).
+Hub: https://gostudios-real.github.io/
